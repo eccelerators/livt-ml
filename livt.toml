@@ -1,6 +1,6 @@
 [project]
 name = "Livt.ML"
-version = "1.6.1"
+version = "1.6.2"
 description = "Fixed-size quantized inference, tensor storage, attention, and transformer building blocks for Livt."
 authors = ["Denis Vasilík"]
 repository = "https://github.com/eccelerators/livt-ml"
@@ -73,7 +73,7 @@ components = [
 
 [dependencies]
 Livt.Math = "1.7.2"
-Livt.IO = "1.8.1"
+Livt.IO = "1.8.2"
 
 [build.debug]
 warnings = ["all"]

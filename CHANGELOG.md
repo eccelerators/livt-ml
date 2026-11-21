@@ -2,6 +2,14 @@
 
 All notable changes to this package are documented here.
 
+## 1.6.2 - 2026-11-21
+
+### Changed
+
+- Update `Livt.IO` to 1.8.2 to align with the standard-library package set.
+  Component APIs, numeric behavior and the `Livt.Math 1.7.2` dependency remain
+  unchanged.
+
 ## 1.6.1 - 2026-11-08
 
 ### Added
