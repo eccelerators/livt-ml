@@ -13,19 +13,19 @@ inspect.
 
 ```toml
 [dependencies]
-"Livt.ML" = "1.6.2"
+"Livt.ML" = "1.6.3"
 ```
 
-Version 1.6.2 aligns its I/O dependency with the current standard-library
+Version 1.6.3 aligns its I/O dependency with the current standard-library
 package set. Component APIs and numeric behavior remain unchanged.
 
-`Livt.ML 1.6.2` depends on `Livt.Math 1.7.2` for reusable arithmetic and
-`Livt.IO 1.8.2` for RAM-backed tensor storage. See [CHANGELOG.md](CHANGELOG.md)
+`Livt.ML 1.6.3` depends on `Livt.Math 1.7.2` for reusable arithmetic and
+`Livt.IO 1.8.3` for RAM-backed tensor storage. See [CHANGELOG.md](CHANGELOG.md)
 for release notes and compatibility guidance. Memory sources
 use the generic Livt.IO API: byte tensors use scheduled
 `BlockRam<byte, 2048>` banks, and causal attention uses
 `AsynchronousDistributedRam32x32`. Run `livt sync` after updating dependencies.
-`Livt.Math 1.7.2` and `Livt.IO 1.8.2` must be available in your registry or local workspace before
+`Livt.Math 1.7.2` and `Livt.IO 1.8.3` must be available in your registry or local workspace before
 resolving this version of `Livt.ML`.
 
 ## 📚 API Overview
