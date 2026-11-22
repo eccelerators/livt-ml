@@ -2,6 +2,15 @@
 
 All notable changes to this package are documented here.
 
+## 1.6.4 - 2026-11-22
+
+### Changed
+
+- Update the arithmetic dependency to `Livt.Math 1.7.3`, which avoids evaluating
+  undefined divider payloads during invalid input cycles.
+- Component APIs, numeric behavior, and the `Livt.IO 1.8.3` dependency remain
+  unchanged.
+
 ## 1.6.3 - 2026-11-22
 
 ### Changed
