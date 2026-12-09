@@ -65,17 +65,16 @@ algorithms or a separate higher-level scheduled service.
 
 ## Development validation
 
-The new Math API must be available before building this ML change with registry
-dependencies. No packages have been published by this work. Validation uses an
-isolated copy of this project with the Math dependency changed to:
+Livt.ML 1.6.5 uses Livt.Math 1.7.4 and Livt.IO 1.9.2. Publish the IO dependency
+before synchronizing and testing this release against the registry. For local
+development, an isolated copy can use a sibling Math checkout:
 
 ```toml
-"Livt.Math" = { path = "/home/vagrant/git/livt/livt-math" }
+"Livt.Math" = { path = "../livt-math" }
 ```
 
-The committed manifest retains its registry dependency. Publish the corresponding
-Math changes before publishing/consuming this ML update, or use a local dependency
-in a development copy. `QuantizedTensorShapeTest` exercises both sides of signed
+The committed manifest retains its registry dependencies. Workspace checks do not
+replace verification of the published packages. `QuantizedTensorShapeTest` exercises both sides of signed
 int32 product overflow without allocating large model storage.
 
 The initial shape-guard migration is recorded in the

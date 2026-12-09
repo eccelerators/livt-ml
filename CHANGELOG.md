@@ -2,6 +2,13 @@
 
 All notable changes to this package are documented here.
 
+## 1.6.5 - 2026-12-09
+
+### Changed
+
+- Update Livt.Math to 1.7.4 and Livt.IO to 1.9.2 for aligned arithmetic and storage dependencies.
+- Public component APIs and numeric behavior are unchanged.
+
 ## 1.6.4 - 2026-11-22
 
 ### Changed
