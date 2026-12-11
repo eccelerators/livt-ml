@@ -65,7 +65,7 @@ algorithms or a separate higher-level scheduled service.
 
 ## Development validation
 
-Livt.ML 1.6.5 uses Livt.Math 1.7.4 and Livt.IO 1.9.2. Publish the IO dependency
+Livt.ML 1.6.6 uses Livt.Math 1.7.4 and Livt.IO 1.9.3. Publish the IO dependency
 before synchronizing and testing this release against the registry. For local
 development, an isolated copy can use a sibling Math checkout:
 

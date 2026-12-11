@@ -26,7 +26,7 @@ truncate other shapes. Existing INT8/16-bit kernels remain unchanged.
 
 The native worker uses a completion toggle, retaining result/status until the
 next command completes. See the [Math contract](../../livt-math/docs/CheckedBlockMac.md)
-for transaction, input-width, overflow and reset details. `Livt.ML 1.6.5` pins
+for transaction, input-width, overflow and reset details. `Livt.ML 1.6.6` pins
 `Livt.Math 1.7.4`, which provides this primitive. Install that Math version
 before synchronizing the ML dependencies.
 

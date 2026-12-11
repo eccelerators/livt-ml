@@ -2,6 +2,13 @@
 
 All notable changes to this package are documented here.
 
+## 1.6.6 - 2026-12-11
+
+### Changed
+
+- Update Livt.IO to 1.9.3 to align with the standard-library package set; retain Livt.Math 1.7.4.
+- Public component APIs and numeric behavior are unchanged.
+
 ## 1.6.5 - 2026-12-09
 
 ### Changed
